@@ -11,3 +11,8 @@ Keep in mind what the string tag is as you'll need to make a `flsestring` attrib
 
 Output (en): `<p>Hello</p>`
 Output (fr): `<p>Bonjour</p>`
+
+## Override Browser Language
+You can override the browser language by adding a `<locale>` tag with an attribute called `value` set to the locale you want to override to. For example:
+
+`<locale value="ja"></locale>`
