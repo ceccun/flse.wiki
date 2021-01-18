@@ -1,0 +1,1 @@
+To trigger Javascript to run as soon as FLSE initializes and sets up your page for the first time, you can define a `flseLoadcall()` in your Javascript and put any scripts under it. It will be called as soon as FLSE initializes.
