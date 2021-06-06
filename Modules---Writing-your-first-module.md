@@ -2,7 +2,7 @@ Writing your first module with FLSE is designed to be easy and accommodate your 
 
 # Creating A Module
 
-Today we're creating a module that will return the time and change the text colour according to an attribute on the module. Let's call it timeWarper for reference.
+Today we're creating a module that will return the time. Let's call it timeWarper for reference.
 
 ## Create File, Setup Import
 
