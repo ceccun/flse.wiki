@@ -13,8 +13,10 @@ To get started with creating our module, we'll need to create a new JS file. We'
 > Inline support for modules and components are not available yet.
 
 We're going to add some boilerplate to our JS file just so we can confirm everything works after, we recommend you also do so:
+```
 console.log("It Works!");
 return "It Works!";
+```
 Whenever a module is placed onto a page, this code will run, console log "It Works", then return "It Works" as the element. Use return to indicate what you want being placed down into the DOM. Bear in mind, return can only be called once and no more code will be able to run, you can use asynchronous methods to still run code after sending a return.
 
 ### Add Your Module
